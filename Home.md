@@ -1,0 +1,2 @@
+Raccolta di risorse (Lemmi, Teoremi, Corollari, ecc.) utili alla risoluzione degli esercizi del Libro 
+[Introduzione alla Teoria della Computazione](https://www.hoepli.it/libro/introduzione-alla-teoria-della-computazione/9788891616180.html?origin=google-shopping).
