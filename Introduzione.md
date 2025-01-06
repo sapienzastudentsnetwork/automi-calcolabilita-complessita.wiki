@@ -1,0 +1,1 @@
+Pagina dedicata raccolta di risorse del capitolo 0 "Introduzione" del Libro [Introduzione alla Teoria della Computazione](https://www.hoepli.it/libro/introduzione-alla-teoria-della-computazione/9788891616180.html?origin=google-shopping).
