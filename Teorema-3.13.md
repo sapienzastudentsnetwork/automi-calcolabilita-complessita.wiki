@@ -26,6 +26,6 @@ $\Large S = \"$ Su input $\Large w = w_1 \dots w_n$ :
 
 1. Inizialmente $\Large S$ mette il suo nastro nel formato che rappresenta tutti i $\Large k$ nastri di $\Large M$. Il nastro formattato contiene $\Large \\#\overset{\cdot}{w_1}w_2\dots w_n\\#\overset{\cdot}{\sqcup}\\#\overset{\cdot}{\sqcup}\\#\dots\\#$
 
-2. Per simulare una singola mossa, $\Large S$ scansiona il suo nastro dal primo $\Large \\#$, che segna l'estremità sinistra, al $\Large (k + 1)$mo $\Large \\#$, che segna l'estremità di destra, per determinare i simboli puntati dalle testine virtuali. Successivamente $\Large S$ fa un secondo passaggio per aggiornare i nastri in accordo alla funzione di transizione di $\Large M$.
+2. Per simulare una singola mossa, $\Large S$ scansiona il suo nastro dal primo $\Large \\#$, che segna l'estremità sinistra, al $\Large (k + 1)$ mo $\Large \\#$, che segna l'estremità di destra, per determinare i simboli puntati dalle testine virtuali. Successivamente $\Large S$ fa un secondo passaggio per aggiornare i nastri in accordo alla funzione di transizione di $\Large M$.
 
 3. Se in qualsiasi momento $\Large S$ sposta una delle testine virtuali a destra su un $\Large \\#$, questa azione significa che $\Large M$ ha spostato la testina corrispondente sulla parte di nastro vuota non letta in precedenza. Quindi $\Large S$ scrive un simbolo blank in questa cella del nastro e sposta il contenuto del nastro, da questa cella fino al simbolo $\Large \\#$ più a destra, di una unità a destra. Poi prosegue la simulazione come prima. $\Large \"$
