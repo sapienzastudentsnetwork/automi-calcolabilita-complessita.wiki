@@ -1,4 +1,4 @@
 * [Home](Home)
 * [Introduzione](Introduzione)
-* [Automi e linguaggi](Automi-e-linguaggi)
-    * [[Linguaggi regolari]]
+* [Automi e Linguaggi](Automi-e-linguaggi)
+    * [[Linguaggi Regolari]]
